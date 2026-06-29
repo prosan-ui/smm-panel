@@ -1,0 +1,6 @@
+{
+  "name": "SMM Panel",
+  "description": "Comprehensive Social Media Marketing panel with real-time cost calculator, multi-platform service catalog, funds management, API documentation, and AI Viral Campaign Optimizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
